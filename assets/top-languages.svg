@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="222" viewBox="0 0 460 222" role="img" aria-label="Most used languages: JavaScript 43%, Python 25%, HTML 17%, CSS 14%, Dockerfile 0%">
+  <title>Most used languages: JavaScript 43%, Python 25%, HTML 17%, CSS 14%, Dockerfile 0%</title>
+  <rect x="0.5" y="0.5" width="459" height="221" rx="12" fill="#0D1B2A" stroke="#1F3352"/>
+  <rect x="24" y="22" width="4" height="18" rx="2" fill="#D4A84B"/>
+  <text x="38" y="37" fill="#E6EDF7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600">Most Used Languages</text>
+  <clipPath id="bar"><rect x="24" y="60" width="412" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="24.00" y="60" width="177.68" height="10" fill="#4F95E8"/>
+    <rect x="201.18" y="60" width="104.88" height="10" fill="#D4A84B"/>
+    <rect x="305.56" y="60" width="71.47" height="10" fill="#7FB2F0"/>
+    <rect x="376.53" y="60" width="59.45" height="10" fill="#2E5F9E"/>
+    <rect x="435.48" y="60" width="1.02" height="10" fill="#8FA3BF"/>
+    <rect x="436.00" y="60" width="0.00" height="10" fill="#1F3352"/>
+  </g>
+  <circle cx="29" cy="98" r="5" fill="#4F95E8"/>
+  <text x="42" y="102" fill="#E6EDF7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">JavaScript</text>
+  <text x="214" y="102" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" text-anchor="end">43.0%</text>
+  <circle cx="247" cy="98" r="5" fill="#D4A84B"/>
+  <text x="260" y="102" fill="#E6EDF7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">Python</text>
+  <text x="432" y="102" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" text-anchor="end">25.3%</text>
+  <circle cx="29" cy="128" r="5" fill="#7FB2F0"/>
+  <text x="42" y="132" fill="#E6EDF7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">HTML</text>
+  <text x="214" y="132" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" text-anchor="end">17.2%</text>
+  <circle cx="247" cy="128" r="5" fill="#2E5F9E"/>
+  <text x="260" y="132" fill="#E6EDF7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">CSS</text>
+  <text x="432" y="132" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" text-anchor="end">14.3%</text>
+  <circle cx="29" cy="158" r="5" fill="#8FA3BF"/>
+  <text x="42" y="162" fill="#E6EDF7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">Dockerfile</text>
+  <text x="214" y="162" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" text-anchor="end">0.1%</text>
+  <text x="24" y="206" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" opacity="0.8">By code size across own public repositories · updated 04 Dec 2026</text>
+</svg>

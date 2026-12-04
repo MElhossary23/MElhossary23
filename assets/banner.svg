@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Mohamed Elhossary — Frontend Developer and IoT &amp; Big Data Analytics student">
+  <title>Mohamed Elhossary — Frontend Developer · IoT &amp; Big Data Analytics</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091424"/>
+      <stop offset="0.55" stop-color="#0D1B2A"/>
+      <stop offset="1" stop-color="#102846"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#4F95E8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#4F95E8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#4F95E8" fill-opacity="0.13"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D1B2A" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#0D1B2A" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#0D1B2A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4A84B"/>
+      <stop offset="1" stop-color="#D4A84B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#dots)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#glow)"/>
+
+  <!-- connected-devices network motif -->
+  <g stroke="#4F95E8" stroke-opacity="0.35" stroke-width="1.2" fill="none">
+    <path d="M760 70 L880 120 L1010 80 L1130 140 L1220 95"/>
+    <path d="M880 120 L930 210 L1060 230 L1130 140"/>
+    <path d="M800 250 L930 210 M1060 230 L1190 260 M1010 80 L1060 230"/>
+    <path d="M930 210 L1010 80"/>
+  </g>
+  <g stroke="#D4A84B" stroke-opacity="0.55" stroke-width="1.2" fill="none" stroke-dasharray="4 5">
+    <path d="M1130 140 L1190 260"/>
+  </g>
+  <g fill="#0D1B2A" stroke-width="2">
+    <circle cx="760" cy="70" r="5" stroke="#4F95E8"/>
+    <circle cx="880" cy="120" r="7" stroke="#4F95E8"/>
+    <circle cx="1010" cy="80" r="6" stroke="#4F95E8"/>
+    <circle cx="1130" cy="140" r="9" stroke="#D4A84B"/>
+    <circle cx="1220" cy="95" r="5" stroke="#4F95E8"/>
+    <circle cx="930" cy="210" r="8" stroke="#4F95E8"/>
+    <circle cx="1060" cy="230" r="6" stroke="#4F95E8"/>
+    <circle cx="800" cy="250" r="5" stroke="#4F95E8"/>
+    <circle cx="1190" cy="260" r="6" stroke="#D4A84B"/>
+  </g>
+  <circle cx="1130" cy="140" r="3" fill="#D4A84B"/>
+  <circle cx="930" cy="210" r="3" fill="#4F95E8"/>
+
+  <!-- small chart motif: data analytics -->
+  <g transform="translate(1005 150)" opacity="0.55">
+    <rect x="0" y="22" width="8" height="18" rx="2" fill="#2A64A3"/>
+    <rect x="13" y="10" width="8" height="30" rx="2" fill="#4F95E8"/>
+    <rect x="26" y="16" width="8" height="24" rx="2" fill="#2A64A3"/>
+    <rect x="39" y="0" width="8" height="40" rx="2" fill="#D4A84B"/>
+  </g>
+
+  <rect width="900" height="320" rx="18" fill="url(#fade)"/>
+
+  <!-- text -->
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+    <text x="72" y="96" fill="#D4A84B" font-size="15" font-weight="600" letter-spacing="3.5">FRONTEND DEVELOPER  ·  IOT &amp; BIG DATA ANALYTICS</text>
+    <text x="70" y="168" fill="#E6EDF7" font-size="62" font-weight="700" letter-spacing="-0.5">Mohamed Elhossary</text>
+    <rect x="72" y="192" width="220" height="2.5" rx="1.25" fill="url(#rule)"/>
+    <text x="72" y="232" fill="#B8C7DA" font-size="20">Responsive, user-friendly web interfaces with JavaScript &amp; React</text>
+    <text x="72" y="264" fill="#8FA3BF" font-size="15">Faculty of Computers &amp; Artificial Intelligence  ·  Menoufia National University</text>
+  </g>
+</svg>
