@@ -27,5 +27,5 @@
   <circle cx="29" cy="158" r="5" fill="#8FA3BF"/>
   <text x="42" y="162" fill="#E6EDF7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">Dockerfile</text>
   <text x="214" y="162" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" text-anchor="end">0.1%</text>
-  <text x="24" y="206" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" opacity="0.8">By code size across own public repositories · updated 09 Dec 2026</text>
+  <text x="24" y="206" fill="#8FA3BF" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" opacity="0.8">By code size across own public repositories · updated 10 Dec 2026</text>
 </svg>
